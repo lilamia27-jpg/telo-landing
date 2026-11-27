@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lilamia27-jpg.github.io/telo-landing/sitemap.xml
